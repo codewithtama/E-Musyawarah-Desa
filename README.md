@@ -97,12 +97,12 @@ Hasil kompilasi akhir akan tersimpan secara otomatis di dalam direktori `/dist` 
 
 <!-- AUTO-UPDATE:START -->
 **⏰ Diperbarui pada:**
-- **WIB:** Senin, 21 Desember 2026 06:19:15 WIB
-- **WITA:** Senin, 21 Desember 2026 07:19:15 WITA
-- **WIT:** Senin, 21 Desember 2026 08:19:15 WIT
+- **WIB:** Senin, 21 Desember 2026 12:07:41 WIB
+- **WITA:** Senin, 21 Desember 2026 13:07:41 WITA
+- **WIT:** Senin, 21 Desember 2026 14:07:41 WIT
 
 **💡 Kutipan Inspiratif:**
-> *"The most disastrous thing that you can ever learn is your first programming language."* — Alan Kay
+> *"Debugging is twice as hard as writing the code in the first place."* — Brian Kernighan
 
 🤝 **Jangan lupa follow:** [Instagram @tams_kaisar](https://instagram.com/tams_kaisar) • [GitHub @codewithtama](https://github.com/codewithtama)
 <!-- AUTO-UPDATE:END -->
