@@ -97,12 +97,12 @@ Hasil kompilasi akhir akan tersimpan secara otomatis di dalam direktori `/dist` 
 
 <!-- AUTO-UPDATE:START -->
 **⏰ Diperbarui pada:**
-- **WIB:** Kamis, 24 Desember 2026 03:32:43 WIB
-- **WITA:** Kamis, 24 Desember 2026 04:32:43 WITA
-- **WIT:** Kamis, 24 Desember 2026 05:32:43 WIT
+- **WIB:** Kamis, 24 Desember 2026 08:18:21 WIB
+- **WITA:** Kamis, 24 Desember 2026 09:18:21 WITA
+- **WIT:** Kamis, 24 Desember 2026 10:18:21 WIT
 
 **💡 Kutipan Inspiratif:**
-> *"Software and cathedrals are much the same — first we build them, then we pray."* — Sam Redwine
+> *"Controlling complexity is the essence of computer programming."* — Brian Kernighan
 
 🤝 **Jangan lupa follow:** [Instagram @tams_kaisar](https://instagram.com/tams_kaisar) • [GitHub @codewithtama](https://github.com/codewithtama)
 <!-- AUTO-UPDATE:END -->
