@@ -97,12 +97,12 @@ Hasil kompilasi akhir akan tersimpan secara otomatis di dalam direktori `/dist` 
 
 <!-- AUTO-UPDATE:START -->
 **⏰ Diperbarui pada:**
-- **WIB:** Jumat, 1 Januari 2027 05:35:26 WIB
-- **WITA:** Jumat, 1 Januari 2027 06:35:26 WITA
-- **WIT:** Jumat, 1 Januari 2027 07:35:26 WIT
+- **WIB:** Jumat, 1 Januari 2027 10:42:20 WIB
+- **WITA:** Jumat, 1 Januari 2027 11:42:20 WITA
+- **WIT:** Jumat, 1 Januari 2027 12:42:20 WIT
 
 **💡 Kutipan Inspiratif:**
-> *"First, solve the problem. Then, write the code."* — John Johnson
+> *"Controlling complexity is the essence of computer programming."* — Brian Kernighan
 
 🤝 **Jangan lupa follow:** [Instagram @tams_kaisar](https://instagram.com/tams_kaisar) • [GitHub @codewithtama](https://github.com/codewithtama)
 <!-- AUTO-UPDATE:END -->
